@@ -6,9 +6,9 @@
 
 Here you can find the documentation for the various implemented languages of this Mod!
 
-- [API](...)
-- [Methods](...) you can use with your Script.
-- [Fields](...) that are public to your Script.
+- [API](API)
+- [Methods](Methods) you can use with your Script.
+- [Fields and Methods](Fields&Methods exposed) that are exposed to your Script.
 
 ***
 
