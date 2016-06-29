@@ -9,6 +9,7 @@ Here you can find the documentation for the various implemented languages of thi
 - [API](API)
 - [Methods](Methods) you can use with your Script.
 - [Fields and Methods](Fields&Methods exposed) that are exposed to your Script.
+- [Selecting Game Objects](https://github.com/L3tum/BesiegeScriptingMod/wiki/Select-Game-Objects)
 
 ***
 
