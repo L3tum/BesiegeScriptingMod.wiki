@@ -1,5 +1,5 @@
 # Selecting Game Objects
-
+* First, open the Scripting Window with **Left CTRL** and **L**, click on **GameObject Options** and then on **Select GameObject(s)**
 * You can select Game Objects by pointing at them with your mouse and pressing **Left CTRL** and **Mouse Wheel**
 * This Game Object should then be highlighted(red)
     * You can deselect a Game Object by doing the above described procedure with an already selected game object
